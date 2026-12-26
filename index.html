@@ -171,6 +171,31 @@ body {
   color: var(--or);
 }
 
+.btn-grey {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.18);
+  color: rgba(255,255,255,0.5);
+}
+
+.hero-mentions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+}
+.hero-mention {
+  background: rgba(0,0,0,0.5);
+  border: 1px solid rgba(240,192,64,0.5);
+  border-radius: var(--radius);
+  padding: 0.7rem 0.9rem;
+  font-size: 0.86rem;
+  line-height: 1.4;
+  color: #fff;
+  text-align: center;
+  backdrop-filter: blur(6px);
+}
+.hero-mention strong { color: var(--or); }
+
 /* ══════ SECTIONS ══════ */
 .section {
   padding: 2.5rem 1.25rem 1.5rem;
@@ -745,15 +770,19 @@ body {
   <div class="hero-overlay"></div>
   <div class="hero-content">
 <p class="hero-tagline">Restaurant & Bar · Simple & naturiste depuis 1932</p>
+    <div class="hero-mentions">
+      <p class="hero-mention"><strong>Buffet du réveillon complet !</strong> La Pomme est ouverte à tous à partir de 22h. Venez faire la fête avec nous.</p>
+      <p class="hero-mention">Il reste quelques places pour le <strong>dîner spectacle du 1er janvier</strong> avec Miss Martini.</p>
+    </div>
     <div class="hero-ctas">
-      <a href="https://commande-en-ligne.laddition.com/commande-en-ligne/lapomme" class="btn btn-or" target="_blank">
-        🍕 Commander une pizza
-      </a>
       <a href="https://reservation.laddition.com/booking/lapomme" class="btn btn-bleu" target="_blank">
         📅 Réserver une table
       </a>
       <a href="https://wa.me/33483994626" class="btn btn-outline" target="_blank">
         💬 WhatsApp · 04 83 99 46 26
+      </a>
+      <a href="https://commande-en-ligne.laddition.com/commande-en-ligne/lapomme" class="btn btn-grey" target="_blank">
+        🍕 Commander une pizza
       </a>
     </div>
   </div>
